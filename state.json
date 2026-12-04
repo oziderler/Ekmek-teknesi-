@@ -1,8 +1,6 @@
 {
  "icerde": {
-  "BTCUSDT": {
-   "Haftalık Pivot S2|53336.1": "2026-12-04T00:39+03:00"
-  },
+  "BTCUSDT": {},
   "ETHUSDT": {
    "Önceki Hafta Dibi (PHL)|1603.23": "2026-12-04T04:35+03:00",
    "Günlük Pivot P|1588.48": "2026-12-04T06:25+03:00",
