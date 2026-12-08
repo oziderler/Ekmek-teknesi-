@@ -3,7 +3,9 @@
   "BTCUSDT": {
    "Günlük Pivot P|47354.2": "2026-12-08T03:34+03:00"
   },
-  "ETHUSDT": {},
+  "ETHUSDT": {
+   "Önceki Gün Dibi (PGL)|1416.83": "2026-12-08T06:09+03:00"
+  },
   "GZNMI": {
    "Önceki Ay Tepesi (PAH)|21.46": "2026-12-07T11:16+03:00",
    "Günlük Pivot S1|21.06": "2026-12-07T12:50+03:00",
